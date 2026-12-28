@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ollie.kingchillithepug.com/sitemap.xml
